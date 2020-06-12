@@ -3,7 +3,7 @@ This page lists projects that are doing semantic annotation of the [CORD-19 data
 Teleconferences are announced on the public [W3C Healthcare and Life Sciences mailing list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/), and minutes are posted there.
 
 <!-- ################################################################################# -->
-## Project name: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's
+## 2020-06-02 Scott Malec, University of Pittsburgh: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's
 
 Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
 
@@ -22,7 +22,7 @@ Slides: https://docs.google.com/presentation/d/13upacoOuKXhguToT-z2MNPE_iDJWY0vv
 Video presentation (recorded June 2, 2020): https://www.youtube.com/watch?v=ydnx_Rg1PYs
 
 <!-- ################################################################################# -->
-## Project name: A Knowledge Graph Integrating Annotations On 20,000 COVID-19 Scientific Articles
+## 2020-06-02 Pedro Szekely, USC Information Sciences Institute: A Knowledge Graph Integrating Annotations On 20,000 COVID-19 Scientific Articles
 
 Contact name and email: Pedro Szekely <szekely@usc.edu>, USC Information Sciences Institute
 
@@ -39,7 +39,7 @@ Slides: https://docs.google.com/presentation/d/1_uFKP6xmcV0rYjqVxorEI97weN4uauPx
 Video presentation (recorded June 2, 2020): https://www.youtube.com/watch?v=ydnx_Rg1PYs&t=2346s
 
 <!-- ################################################################################# -->
-## Project name: TERMite CORD19
+## 2020-05-26 Oliver Giles, SciBite: TERMite CORD19
 
 Contact name and email: Oliver Giles <oliver.giles@scibite.com> and James Malone <james@scibite.com>, SciBite
 
@@ -56,7 +56,7 @@ Slides: https://lists.w3.org/Archives/Public/www-archive/2020May/att-0003/covid1
 Video presentation (recorded May 26, 2020): https://www.youtube.com/watch?v=3IdkRU9Durc
 
 <!-- ################################################################################# -->
-## Project name: OmniCORD
+## 2020-05-19 Gaurav Vaidya: OmniCORD
 
 Contact name and email: Gaurav Vaidya, http://www.ggvaidya.com/
 
@@ -73,7 +73,7 @@ Slides: https://docs.google.com/presentation/d/1ghAqVwgrCO6moGyWNSZfRBApMZfJnoqa
 Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=9s
 
 <!-- ################################################################################# -->
-## Project name: Entity-Based-Document-Classification-on-the-CORD---19-Corpus
+## 2020-05-19 Gollam Rabby, VSE University, Prague: Entity-Based-Document-Classification-on-the-CORD---19-Corpus
 
 Contact name and email: Tomáš Kliegr <tomas.kliegr@vse.cz>, Gollam Rabby <rabby2186@gmail.com> 
 
@@ -94,7 +94,8 @@ Slides: https://github.com/corei5/Entity-Based-Document-Classification-on-the-CO
 Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=525s
 
 <!-- ################################################################################# -->
-## Project name: KG-COVID-19: a knowledge graph for COVID-19
+## 2020-05-19 Marcin Joachimiak, Lawrence Berkeley National
+Laboratory: KG-COVID-19, a knowledge graph for COVID-19
 response
 
 Contact name and email: Marcin Joachimiak <marcinjoachimiak@gmail.com>, Lawrence Berkeley National
@@ -114,7 +115,7 @@ Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG
 
 
 <!-- ################################################################################# -->
-## Project name: Modeling COVID-19 From the Clinic Back
+## 2020-05-19 Michael Liebman, IPQ Analytics LLC: Modeling COVID-19 From the Clinic Back
 
 Contact name and email: Michael Liebman <michael.liebman@ipqanalytics.com> IPQ Analytics LLC
 
@@ -131,7 +132,7 @@ Slides: Not available
 Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=1503s
 
 <!-- ################################################################################# -->
-## Project name: CORD-19-on-FHIR
+## 2020-05-19 David Booth, Mayo Clinic (consultant): CORD-19-on-FHIR
 
 Contact name and email: David Booth <david@dbooth.org>, Jiang, Guoqian, M.D., Ph.D. <Jiang.Guoqian@mayo.edu>, Harold Solbrig <solbrig@jhu.edu> 
 
@@ -149,7 +150,7 @@ Slides: https://tinyurl.com/cord-19-on-fhir
 Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
 
 <!-- ################################################################################# -->
-## Project name: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)
+## 2020-05-12 Franck Michel, Université Côte d’Azur, CNRS, Inria: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)
 
 Contact name and email: Fabien Gandon <fabien.gandon@inria.fr>, Franck Michel <fmichel@i3s.unice.fr>
 
