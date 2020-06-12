@@ -40,9 +40,9 @@ Slides: https://docs.google.com/presentation/d/13upacoOuKXhguToT-z2MNPE_iDJWY0vv
 Video presentation (recorded June 2, 2020): @@@@
 
 <!-- ################################################################################# -->
-## Project name: 
+## Project name: A Knowledge Graph Integrating Annotations On 20,000 COVID-19 Scientific Articles
 
-Contact name and email: 
+Contact name and email: Pedro Szekely <szekely@usc.edu>, USC Information Sciences Institute
 
 Description: 
 
@@ -50,11 +50,11 @@ Data format(s):
 
 Data license: 
 
-Website or github URL: 
+Website or github URL: https://usc-isi-i2.github.io/home/
 
-Slides: 
+Slides: https://docs.google.com/presentation/d/1_uFKP6xmcV0rYjqVxorEI97weN4uauPxG11YHTo6tD8/edit?usp=sharing
 
-Video presentation (recorded June 2, 2020): @@@@
+Video presentation (recorded June 2, 2020): https://www.youtube.com/watch?v=ydnx_Rg1PYs&t=2346s
 
 <!-- ################################################################################# -->
 ## Project name: OmniCORD
