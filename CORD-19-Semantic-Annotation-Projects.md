@@ -20,7 +20,7 @@ Slides: https://tinyurl.com/cord-19-on-fhir
 
 Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
 
-
+<!-- ################################################################################# -->
 ## Project name: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's
 
 Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
@@ -39,6 +39,7 @@ Slides: https://docs.google.com/presentation/d/13upacoOuKXhguToT-z2MNPE_iDJWY0vv
 
 Video presentation (recorded June 2, 2020): @@@@
 
+<!-- ################################################################################# -->
 ## Project name: OmniCORD
 
 Contact name and email: Gaurav Vaidya, http://www.ggvaidya.com/
@@ -55,6 +56,7 @@ Slides: https://docs.google.com/presentation/d/1ghAqVwgrCO6moGyWNSZfRBApMZfJnoqa
 
 Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=9s
 
+<!-- ################################################################################# -->
 ## Project name: Entity-Based-Document-Classification-on-the-CORD---19-Corpus
 
 Contact name and email: Tomáš Kliegr <tomas.kliegr@vse.cz>, Gollam Rabby <rabby2186@gmail.com> 
@@ -75,6 +77,7 @@ Slides: https://github.com/corei5/Entity-Based-Document-Classification-on-the-CO
 
 Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=525s
 
+<!-- ################################################################################# -->
 ## Project name: KG-COVID-19: a knowledge graph for COVID-19
 response
 
@@ -108,6 +111,9 @@ Website or github URL: http://github.com/GillesVandewiele/COVID-KG/ & https://ww
 
 Slides: 
 
+Video presentation (recorded @@@@): 
+
+<!-- ################################################################################# -->
 ## Project name: Covid19-pubannotation
 
 Contact name and email: Jin-Dong Kim <jindong.kim@gmail.com>
@@ -122,6 +128,9 @@ Website or github URL: http://pubannotation.org/
 
 Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87McuDVaLbI1g/edit#slide=id.g726dbf02a0_0_0
 
+Video presentation (recorded @@@@): 
+
+<!-- ################################################################################# -->
 ## Project name: ? (James Malone)
 
 Contact name and email: James Malone <james@scibite.com>
@@ -136,6 +145,9 @@ Website or github URL:
 
 Slides:
 
+Video presentation (recorded @@@@): 
+
+<!-- ################################################################################# -->
 ## Project name: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)
 
 Contact name and email: Fabien Gandon <fabien.gandon@inria.fr>, Franck Michel <fmichel@i3s.unice.fr>
@@ -152,6 +164,9 @@ SPARQL endpoint: https://covid19.i3s.unice.fr/sparql
 
 Slides:
 
+Video presentation (recorded @@@@): 
+
+<!-- ################################################################################# -->
 ## Project name: CovidChallenge? (provisional)
 
 Contact name and email: Victor Mireles victor.mireles@semantic-web.com 
@@ -166,6 +181,9 @@ Website or github URL:   Coming soon
 
 Slides:
 
+Video presentation (recorded @@@@): 
+
+<!-- ################################################################################# -->
 ## Project name: CORD-ReDrugS 
 
 Contact name and email: Jim McCusker <mccusj2@rpi.edu>
@@ -182,3 +200,5 @@ Data license: TBD
 Website or github URL: 
 
 Slides: 
+
+Video presentation (recorded @@@@): 
