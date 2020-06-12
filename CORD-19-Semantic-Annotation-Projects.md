@@ -2,6 +2,7 @@ This page lists projects that are doing semantic annotation of the [CORD-19 data
 
 Teleconferences are announced on the public [W3C Healthcare and Life Sciences mailing list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/), and minutes are posted there.
 
+<!-- ################################################################################# -->
 ## Project name: CORD-19-on-FHIR
 
 Contact name and email: David Booth <david@dbooth.org>, Jiang, Guoqian, M.D., Ph.D. <Jiang.Guoqian@mayo.edu>, Harold Solbrig <solbrig@jhu.edu> 
@@ -92,6 +93,7 @@ Slides: https://lists.w3.org/Archives/Public/www-archive/2020May/att-0002/01-par
 
 Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=996s
 
+<!-- ################################################################################# -->
 ## Project name: COVID-KG
 
 Contact name and email: Gilles Vandewiele <gilles.vandewiele@ugent.be>, Bram Steenwinckel <bram.steenwickel@ugent.be> 
