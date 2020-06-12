@@ -1,4 +1,4 @@
-This page lists all known projects that are doing semantic annotation of the [CORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research).  If you know of a project that is not listed here, please add it **AND please contact [David Booth](mailto:david@dbooth.org)**, who chairs a weekly teleconference (11am Boston time) to coordinate and learn about each other's efforts.
+This page lists projects that are doing semantic annotation of the [CORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research).  If you know of a project that is not listed here, please add it **AND please contact [David Booth](mailto:david@dbooth.org)**, who chairs a weekly teleconference (11am Boston time) to coordinate and learn about each other's efforts.
 
 Discussion of this work is on the public [W3C Healthcare and Life Sciences mailing list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/), and teleconference minutes are posted there.
 
@@ -11,28 +11,14 @@ Mutation and Strain.  The result is represented in FHIR RDF.
 
 Data format(s): FHIR RDF
 
-Data license: Our annotations are CC0 licensed.
+Data license: Our annotations are CC0 licensed, though the CORD-19 dataset has its own licensing.
 
 Website or github URL: https://github.com/fhircat/CORD-19-on-FHIR 
 
-Slides: https://lists.w3.org/Archives/Public/www-archive/2020Apr/att-0002/CORD-19-on-FHIR-2020-0-31.pdf
+Slides: https://tinyurl.com/cord-19-on-fhir 
 
-## Project name: CORD-ReDrugS 
+Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
 
-Contact name and email: Jim McCusker <mccusj2@rpi.edu>
-
-Description: Enhance ReDrugS [1] to use extracted entities and relations from [2] to repurpose potential therapies.
-
-[1] McCusker JP, Dumontier M, Yan R, He S, Dordick JS, McGuinness DL. 2017. Finding melanoma drugs through a probabilistic knowledge graph. PeerJ Computer Science 3:e106 doi:10.7717/peerj-cs.106
-[2] kaggle.com/yitongtseo/cord19-named-entities
-
-Data format(s): RDF, SIO + PROV
-
-Data license: TBD
-
-Website or github URL: 
-
-Slides: 
 
 ## Project name: CORD-SEMANTICTRIPLES
 
@@ -139,3 +125,20 @@ Data license: Coming soon
 Website or github URL:   Coming soon
 
 Slides:
+
+## Project name: CORD-ReDrugS 
+
+Contact name and email: Jim McCusker <mccusj2@rpi.edu>
+
+Description: Enhance ReDrugS [1] to use extracted entities and relations from [2] to repurpose potential therapies.
+
+[1] McCusker JP, Dumontier M, Yan R, He S, Dordick JS, McGuinness DL. 2017. Finding melanoma drugs through a probabilistic knowledge graph. PeerJ Computer Science 3:e106 doi:10.7717/peerj-cs.106
+[2] kaggle.com/yitongtseo/cord19-named-entities
+
+Data format(s): RDF, SIO + PROV
+
+Data license: TBD
+
+Website or github URL: 
+
+Slides: 
