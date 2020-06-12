@@ -38,7 +38,23 @@ Slides: https://docs.google.com/presentation/d/13upacoOuKXhguToT-z2MNPE_iDJWY0vv
 
 Video presentation (recorded June 2, 2020): @@@@
 
-## Project name: ? (Tomáš Kliegr and Gollam Rabby)
+## Project name: OmniCORD
+
+Contact name and email: Gaurav Vaidya, http://www.ggvaidya.com/
+
+Description: 
+
+Data format(s): 
+
+Data license: 
+
+Website or github URL: https://github.com/NCATS-Gamma/omnicorp
+
+Slides: https://docs.google.com/presentation/d/1ghAqVwgrCO6moGyWNSZfRBApMZfJnoqa9Z5NwhRF53g/edit#slide=id.gc6f980f91_0_0
+
+Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=9s
+
+## Project name: Entity-Based-Document-Classification-on-the-CORD---19-Corpus
 
 Contact name and email: Tomáš Kliegr <tomas.kliegr@vse.cz>, Gollam Rabby <rabby2186@gmail.com> 
 
@@ -54,7 +70,23 @@ Website or github URL:
 - Demo of our web-based self-service  EasyMiner tool for learning rules from single CSVs.
 - Demo of our web-based self-service  RDFRules tool for learning rules from RDF KGs.
 
-Slides: 
+Slides: https://github.com/corei5/Entity-Based-Document-Classification-on-the-CORD---19-Corpus
+
+Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=525s
+
+## Project name: 
+
+Contact name and email: 
+Description: 
+Data format(s): 
+
+Data license: 
+
+Website or github URL: 
+
+Slides: https://lists.w3.org/Archives/Public/www-archive/2020May/att-0002/01-part
+
+Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=996s
 
 ## Project name: COVID-KG
 
