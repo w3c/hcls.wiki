@@ -20,7 +20,7 @@ Slides: https://tinyurl.com/cord-19-on-fhir
 Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
 
 
-## Project name: CORD-SEMANTICTRIPLES
+## Project name: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's
 
 Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
 
@@ -34,7 +34,9 @@ Website or github URL: https://github.com/kingfish777/COVID19 still a mess. See 
 
 Draft paper: https://docs.google.com/document/d/1qQkLlvwOWOy1Rt7eUTKTCUfh-WodyXd8uv8UTnpCGoA/edit#
 
-Slides: 
+Slides: https://docs.google.com/presentation/d/13upacoOuKXhguToT-z2MNPE_iDJWY0vvbFz8NDAWpaQ/edit?usp=sharing
+
+Video presentation (recorded June 2, 2020): @@@@
 
 ## Project name: ? (Tomáš Kliegr and Gollam Rabby)
 
