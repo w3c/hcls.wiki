@@ -81,7 +81,7 @@ Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG
 ## Project name: KG-COVID-19: a knowledge graph for COVID-19
 response
 
-Contact name and email: Marcin Joachimiak, Team from Lawrence Berkeley National
+Contact name and email: Marcin Joachimiak <marcinjoachimiak@gmail.com>, Lawrence Berkeley National
 Laboratory, Monarch Initiative, and IDG
 
 Description: Lightweight construction and maintenance of knowledge graphs for COVID-19 drug repurposing efforts.
@@ -95,6 +95,24 @@ Website or github URL: https://covidscholar.org/
 Slides: https://lists.w3.org/Archives/Public/www-archive/2020May/att-0002/01-part
 
 Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=996s
+
+
+<!-- ################################################################################# -->
+## Project name: Modeling COVID-19 From the Clinic Back
+
+Contact name and email: Michael Liebman <michael.liebman@ipqanalytics.com> IPQ Analytics LLC
+
+Description: 
+
+Data format(s): 
+
+Data license: 
+
+Website or github URL: 
+
+Slides: Not available
+
+Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=1503s
 
 <!-- ################################################################################# -->
 ## Project name: COVID-KG
