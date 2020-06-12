@@ -39,6 +39,23 @@ Slides: https://docs.google.com/presentation/d/1_uFKP6xmcV0rYjqVxorEI97weN4uauPx
 Video presentation (recorded June 2, 2020): https://www.youtube.com/watch?v=ydnx_Rg1PYs&t=2346s
 
 <!-- ################################################################################# -->
+## Project name: 
+
+Contact name and email: 
+
+Description: 
+
+Data format(s): 
+
+Data license: 
+
+Website or github URL: 
+
+Slides: 
+
+Video presentation (recorded May 26, 2020): 
+
+<!-- ################################################################################# -->
 ## Project name: OmniCORD
 
 Contact name and email: Gaurav Vaidya, http://www.ggvaidya.com/
