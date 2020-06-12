@@ -3,24 +3,6 @@ This page lists projects that are doing semantic annotation of the [CORD-19 data
 Teleconferences are announced on the public [W3C Healthcare and Life Sciences mailing list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/), and minutes are posted there.
 
 <!-- ################################################################################# -->
-## Project name: CORD-19-on-FHIR
-
-Contact name and email: David Booth <david@dbooth.org>, Jiang, Guoqian, M.D., Ph.D. <Jiang.Guoqian@mayo.edu>, Harold Solbrig <solbrig@jhu.edu> 
-
-Description: We are currently doing NLP to extract Conditions, Medications and Procedures from title and abstract.  We plan to expand this to also look at the article full text where available.  We are also using Pubtator to extract Species, Gene, Disease, Chemical, CellLine, 
-Mutation and Strain.  The result is represented in FHIR RDF.
-
-Data format(s): FHIR RDF
-
-Data license: Our annotations are CC0 licensed, though the CORD-19 dataset has its own licensing.
-
-Website or github URL: https://github.com/fhircat/CORD-19-on-FHIR 
-
-Slides: https://tinyurl.com/cord-19-on-fhir 
-
-Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
-
-<!-- ################################################################################# -->
 ## Project name: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's
 
 Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
@@ -130,6 +112,24 @@ Website or github URL:
 Slides: Not available
 
 Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=1503s
+
+<!-- ################################################################################# -->
+## Project name: CORD-19-on-FHIR
+
+Contact name and email: David Booth <david@dbooth.org>, Jiang, Guoqian, M.D., Ph.D. <Jiang.Guoqian@mayo.edu>, Harold Solbrig <solbrig@jhu.edu> 
+
+Description: We are currently doing NLP to extract Conditions, Medications and Procedures from title and abstract.  We plan to expand this to also look at the article full text where available.  We are also using Pubtator to extract Species, Gene, Disease, Chemical, CellLine, 
+Mutation and Strain.  The result is represented in FHIR RDF.
+
+Data format(s): FHIR RDF
+
+Data license: Our annotations are CC0 licensed, though the CORD-19 dataset has its own licensing.
+
+Website or github URL: https://github.com/fhircat/CORD-19-on-FHIR 
+
+Slides: https://tinyurl.com/cord-19-on-fhir 
+
+Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
 
 <!-- ################################################################################# -->
 ## Project name: COVID-KG
