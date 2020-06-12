@@ -53,7 +53,7 @@ Website or github URL: https://www.scibite.com/
 
 Slides: https://lists.w3.org/Archives/Public/www-archive/2020May/att-0003/covid19.pdf
 
-Video presentation (recorded May 26, 2020): 
+Video presentation (recorded May 26, 2020): https://www.youtube.com/watch?v=3IdkRU9Durc
 
 <!-- ################################################################################# -->
 ## Project name: OmniCORD
@@ -149,6 +149,25 @@ Slides: https://tinyurl.com/cord-19-on-fhir
 Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
 
 <!-- ################################################################################# -->
+## Project name: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)
+
+Contact name and email: Fabien Gandon <fabien.gandon@inria.fr>, Franck Michel <fmichel@i3s.unice.fr>
+
+Description: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG) is an RDF dataset describing named entities identified in the scholarly articles of the COVID-19 Open Research Dataset (CORD-19).  CORD19-NEKG is an initiative of the Wimmics team. RDF files are generated using Morph-xR2RML, an implementation of the xR2RML mapping language.
+
+Data format(s): RDF Turtle
+
+Data license: CORD19 license for the part of the dataset which is just an RDF version of CORD19 metadata, Open Data Commons Attribution License (https://opendatacommons.org/licenses/by/index.html) for the annotations that we produced.
+
+Website or github URL: https://github.com/Wimmics/cord19-nekg
+Download: https://github.com/Wimmics/cord19-nekg/tree/master/dataset
+SPARQL endpoint: https://covid19.i3s.unice.fr/sparql
+
+Slides: https://www.dropbox.com/s/nnyg1o45f9dvimk/20200512%20Covid-on-the-Web%20-%20CORD-19%20semantic%20annotations.pdf?dl=0
+
+Video presentation (recorded May 12, 2020): https://www.youtube.com/watch?v=oUk9PXGM2fY
+
+<!-- ################################################################################# -->
 ## Project name: COVID-KG
 
 Contact name and email: Gilles Vandewiele <gilles.vandewiele@ugent.be>, Bram Steenwinckel <bram.steenwickel@ugent.be> 
@@ -181,42 +200,6 @@ Website or github URL: http://pubannotation.org/
 Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87McuDVaLbI1g/edit#slide=id.g726dbf02a0_0_0
 
 Video presentation (recorded @@@@): 
-
-<!-- ################################################################################# -->
-## Project name: 
-
-Contact name and email: 
-
-Description: 
-
-Data format(s): 
-
-Data license: 
-
-Website or github URL: 
-
-Slides:
-
-Video presentation (recorded @@@@): 
-
-<!-- ################################################################################# -->
-## Project name: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)
-
-Contact name and email: Fabien Gandon <fabien.gandon@inria.fr>, Franck Michel <fmichel@i3s.unice.fr>
-
-Description: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG) is an RDF dataset describing named entities identified in the scholarly articles of the COVID-19 Open Research Dataset (CORD-19).  CORD19-NEKG is an initiative of the Wimmics team. RDF files are generated using Morph-xR2RML, an implementation of the xR2RML mapping language.
-
-Data format(s): RDF Turtle
-
-Data license: CORD19 license for the part of the dataset which is just an RDF version of CORD19 metadata, Open Data Commons Attribution License (https://opendatacommons.org/licenses/by/index.html) for the annotations that we produced.
-
-Website or github URL: https://github.com/Wimmics/cord19-nekg
-Download: https://github.com/Wimmics/cord19-nekg/tree/master/dataset
-SPARQL endpoint: https://covid19.i3s.unice.fr/sparql
-
-Slides: https://www.dropbox.com/s/nnyg1o45f9dvimk/20200512%20Covid-on-the-Web%20-%20CORD-19%20semantic%20annotations.pdf?dl=0
-
-Video presentation (recorded May 12, 2020): https://www.youtube.com/watch?v=oUk9PXGM2fY
 
 <!-- ################################################################################# -->
 ## Project name: CovidChallenge? (provisional)
@@ -252,5 +235,22 @@ Data license: TBD
 Website or github URL: 
 
 Slides: 
+
+Video presentation (recorded @@@@): 
+
+<!-- ################################################################################# -->
+## Project name: 
+
+Contact name and email: 
+
+Description: 
+
+Data format(s): 
+
+Data license: 
+
+Website or github URL: 
+
+Slides:
 
 Video presentation (recorded @@@@): 
