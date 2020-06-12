@@ -53,7 +53,7 @@ Website or github URL: https://github.com/NCATS-Gamma/omnicorp
 
 Slides: https://docs.google.com/presentation/d/1ghAqVwgrCO6moGyWNSZfRBApMZfJnoqa9Z5NwhRF53g/edit#slide=id.gc6f980f91_0_0
 
-Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=9s
+Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=9s
 
 <!-- ################################################################################# -->
 ## Project name: Entity-Based-Document-Classification-on-the-CORD---19-Corpus
@@ -74,7 +74,7 @@ Website or github URL:
 
 Slides: https://github.com/corei5/Entity-Based-Document-Classification-on-the-CORD---19-Corpus
 
-Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=525s
+Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=525s
 
 <!-- ################################################################################# -->
 ## Project name: KG-COVID-19: a knowledge graph for COVID-19
@@ -93,7 +93,7 @@ Website or github URL: https://covidscholar.org/
 
 Slides: https://lists.w3.org/Archives/Public/www-archive/2020May/att-0002/01-part
 
-Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=996s
+Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=996s
 
 
 <!-- ################################################################################# -->
@@ -111,7 +111,7 @@ Website or github URL:
 
 Slides: Not available
 
-Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=1503s
+Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=1503s
 
 <!-- ################################################################################# -->
 ## Project name: CORD-19-on-FHIR
@@ -129,7 +129,7 @@ Website or github URL: https://github.com/fhircat/CORD-19-on-FHIR
 
 Slides: https://tinyurl.com/cord-19-on-fhir 
 
-Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
+Video presentation (recorded May 19, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=2218s
 
 <!-- ################################################################################# -->
 ## Project name: COVID-KG
