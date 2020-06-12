@@ -74,15 +74,19 @@ Slides: https://github.com/corei5/Entity-Based-Document-Classification-on-the-CO
 
 Video presentation (recorded May 20, 2020): https://www.youtube.com/watch?v=YcoG9H6r7R0&t=525s
 
-## Project name: 
+## Project name: KG-COVID-19: a knowledge graph for COVID-19
+response
 
-Contact name and email: 
-Description: 
-Data format(s): 
+Contact name and email: Marcin Joachimiak, Team from Lawrence Berkeley National
+Laboratory, Monarch Initiative, and IDG
+
+Description: Lightweight construction and maintenance of knowledge graphs for COVID-19 drug repurposing efforts.
+
+Data format(s): RDF/TTL http://kg-hub.berkeleybop.io/kg-covid-19.nt.gz
 
 Data license: 
 
-Website or github URL: 
+Website or github URL: https://covidscholar.org/
 
 Slides: https://lists.w3.org/Archives/Public/www-archive/2020May/att-0002/01-part
 
