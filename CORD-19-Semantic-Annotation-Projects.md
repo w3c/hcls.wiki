@@ -19,7 +19,7 @@ Draft paper: https://docs.google.com/document/d/1qQkLlvwOWOy1Rt7eUTKTCUfh-WodyXd
 
 Slides: https://docs.google.com/presentation/d/13upacoOuKXhguToT-z2MNPE_iDJWY0vvbFz8NDAWpaQ/edit?usp=sharing
 
-Video presentation (recorded June 2, 2020): @@@@
+Video presentation (recorded June 2, 2020): https://www.youtube.com/watch?v=ydnx_Rg1PYs
 
 <!-- ################################################################################# -->
 ## Project name: A Knowledge Graph Integrating Annotations On 20,000 COVID-19 Scientific Articles
@@ -39,9 +39,9 @@ Slides: https://docs.google.com/presentation/d/1_uFKP6xmcV0rYjqVxorEI97weN4uauPx
 Video presentation (recorded June 2, 2020): https://www.youtube.com/watch?v=ydnx_Rg1PYs&t=2346s
 
 <!-- ################################################################################# -->
-## Project name: 
+## Project name: TERMite CORD19
 
-Contact name and email: 
+Contact name and email: Oliver Giles <oliver.giles@scibite.com> and James Malone <james@scibite.com>, SciBite
 
 Description: 
 
@@ -49,9 +49,9 @@ Data format(s):
 
 Data license: 
 
-Website or github URL: 
+Website or github URL: https://www.scibite.com/
 
-Slides: 
+Slides: https://lists.w3.org/Archives/Public/www-archive/2020May/att-0003/covid19.pdf
 
 Video presentation (recorded May 26, 2020): 
 
@@ -183,9 +183,9 @@ Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87
 Video presentation (recorded @@@@): 
 
 <!-- ################################################################################# -->
-## Project name: ? (James Malone)
+## Project name: 
 
-Contact name and email: James Malone <james@scibite.com>
+Contact name and email: 
 
 Description: 
 
