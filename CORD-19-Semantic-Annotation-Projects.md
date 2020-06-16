@@ -50,7 +50,11 @@ Data format(s):
 
 Data license: 
 
-Website or github URL: https://usc-isi-i2.github.io/home/
+Website or github URL: https://github.com/usc-isi-i2/kgtk
+
+Paper: https://arxiv.org/abs/2006.00088
+
+Jupyter Notebook with example on how to create the COVID-19 KG using KGTK: https://github.com/usc-isi-i2/CKG-COVID-19/blob/dev/build-covid-kg.ipynb
 
 Slides: https://docs.google.com/presentation/d/1_uFKP6xmcV0rYjqVxorEI97weN4uauPxG11YHTo6tD8/edit?usp=sharing
 
