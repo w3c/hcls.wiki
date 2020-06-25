@@ -41,23 +41,23 @@ Video presentation (recorded @@@@): @@@@
 
 
 <!-- ################################################################################# -->
-## ####
+## 2020-06-16 Feichen Shen and David Oniani, Mayo Clinic: Constructing Co-occurrence Network Embeddings
 
-Contact name and email: @@@@
+CONSTRUCTING CO-OCCURRENCE NETWORK EMBEDDINGS
 
-Description: @@@@
+Contact name and email: Feichen Shen, Ph.D. <Shen.Feichen@mayo.edu> and David Oniani <Oniani.David@mayo.edu>
 
-Data format(s): @@@@
+Description: Constructing Co-occurrence Network Embeddings to Assist Associate Extraction for COVID-19 and Other Coronavirus Infectious Diseases
 
-Data license: @@@@
+Data format(s): 
 
-Website or github URL: @@@@
+Data license: 
 
-Draft paper: @@@@
+Website or github URL: 
 
-Slides: @@@@
+Slides: https://www.davidoniani.com/research/co-occurence-network-embeddings-presentation.pdf
 
-Video presentation (recorded @@@@): @@@@
+Video presentation (recorded 16-Jun-2020): @@@@
 
 
 <!-- ################################################################################# -->
