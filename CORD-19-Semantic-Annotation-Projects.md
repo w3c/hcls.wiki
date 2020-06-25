@@ -21,6 +21,46 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 <!-- ################################################################################# -->
+## ####
+
+Contact name and email: @@@@
+
+Description: @@@@
+
+Data format(s): @@@@
+
+Data license: @@@@
+
+Website or github URL: @@@@
+
+Draft paper: @@@@
+
+Slides: @@@@
+
+Video presentation (recorded @@@@): @@@@
+
+
+<!-- ################################################################################# -->
+## ####
+
+Contact name and email: @@@@
+
+Description: @@@@
+
+Data format(s): @@@@
+
+Data license: @@@@
+
+Website or github URL: @@@@
+
+Draft paper: @@@@
+
+Slides: @@@@
+
+Video presentation (recorded @@@@): @@@@
+
+
+<!-- ################################################################################# -->
 ## 2020-06-02 Scott Malec, University of Pittsburgh: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's
 
 Contact name and email: Scott Malec (scott.malec@gmail.com | sam413@pitt.edu)
