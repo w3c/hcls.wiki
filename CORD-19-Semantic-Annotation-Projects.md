@@ -21,23 +21,24 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
 
 
 <!-- ################################################################################# -->
-## @@@@
+## 2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: A knowledge graph for COVID-19 response
 
-Contact name and email: @@@@
+Contact name and email: Marcin Joachimiak <marcinjoachimiak@gmail.com>
 
-Description: @@@@
+Description: 
 
-Data format(s): @@@@
+Data format(s): 
 
-Data license: @@@@
+Data license: 
 
-Website or github URL: @@@@
+Website or github URL: 
 
-Draft paper: @@@@
+Draft paper: 
 
-Slides: @@@@
+Slides: https://docs.google.com/presentation/d/1_QVXyHeJMiFUHInaKlS8db9Yz0fpZUhK5aSG18JLFtw/edit#slide=id.g8cdd816443_0_877
 
-Video presentation (recorded @@@@): @@@@
+Video presentation (recorded 2020-07-28): https://youtu.be/iGqRvKhuuSs
+
 
 <!-- ################################################################################# -->
 ## 2020-07-21 Michael Liebman, IPQ Analytics: Modeling COVID-19, from the clinic back
@@ -58,6 +59,7 @@ Slides:
 
 Video presentation (recorded 2020-07-21): https://youtu.be/ueJunueo3hg
 
+
 <!-- ################################################################################# -->
 ##  Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.  
 
@@ -76,6 +78,7 @@ Draft paper:
 Slides: https://docs.google.com/presentation/d/1xaS_88sJ47iSrvv0ezOfjscIvG2VINUe7vqrUEMiaCA/edit?usp=sharing
 
 Video presentation (Recorded 2020-06-16): https://youtu.be/HnoTDndSK_A
+
 
 <!-- ################################################################################# -->
 ## 2020-06-16 Feichen Shen and David Oniani, Mayo Clinic: Constructing Co-occurrence Network Embeddings
