@@ -3,26 +3,27 @@ This page lists projects that are doing semantic annotation of the [CORD-19 data
 Teleconferences are announced on the public [W3C Healthcare and Life Sciences mailing list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/), and minutes are posted there.
 
 ### Table of Contents
-- [2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: A knowledge graph for COVID-19 response](#2020-07-28-marcin-joachimiak--lawrence-berkeley-natl-lab--a-knowledge-graph-for-covid-19-response)
-- [2020-07-21 Michael Liebman, IPQ Analytics: Modeling COVID-19, from the clinic back](#2020-07-21-michael-liebman--ipq-analytics--modeling-covid-19--from-the-clinic-back)
-- [Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.](#victor-mireles--semantic-web-company--covid-19-knowledge-graph)
-- [2020-06-16 Feichen Shen and David Oniani, Mayo Clinic: Constructing Co-occurrence Network Embeddings](#2020-06-16-feichen-shen-and-david-oniani--mayo-clinic--constructing-co-occurrence-network-embeddings)
-- [2020-06-02 Scott Malec, University of Pittsburgh: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's](#2020-06-02-scott-malec--university-of-pittsburgh--cord-semantictriples---machine-reading-for-covid-19-and-alzheimer-s)
-- [2020-06-02 Pedro Szekely, USC Information Sciences Institute: A Knowledge Graph Integrating Annotations On 20,000 COVID-19 Scientific Articles](#2020-06-02-pedro-szekely--usc-information-sciences-institute--a-knowledge-graph-integrating-annotations-on-20-000-covid-19-scientific-articles)
-- [2020-05-26 Oliver Giles, SciBite: TERMite CORD19](#2020-05-26-oliver-giles--scibite--termite-cord19)
-- [2020-05-19 Gaurav Vaidya: OmniCORD](#2020-05-19-gaurav-vaidya--omnicord)
-- [2020-05-19 Gollam Rabby, VSE University, Prague: Entity-Based-Document-Classification-on-the-CORD---19-Corpus](#2020-05-19-gollam-rabby--vse-university--prague--entity-based-document-classification-on-the-cord---19-corpus)
-- [2020-05-19 Marcin Joachimiak, Lawrence Berkeley National](#2020-05-19-marcin-joachimiak--lawrence-berkeley-national)
-- [2020-05-19 Michael Liebman, IPQ Analytics LLC: Modeling COVID-19 From the Clinic Back](#2020-05-19-michael-liebman--ipq-analytics-llc--modeling-covid-19-from-the-clinic-back)
-- [2020-05-19 David Booth, Mayo Clinic (consultant): CORD-19-on-FHIR](#2020-05-19-david-booth--mayo-clinic--consultant---cord-19-on-fhir)
-- [2020-05-12 Franck Michel, Université Côte d’Azur, CNRS, Inria: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)](#2020-05-12-franck-michel--universit--c-te-d-azur--cnrs--inria--cord-19-named-entities-knowledge-graph--cord19-nekg-)
-- [Project name: COVID-KG](#project-name--covid-kg)
-- [Project name: Covid19-pubannotation](#project-name--covid19-pubannotation)
-- [Project name: CovidChallenge? (provisional)](#project-name--covidchallenge---provisional-)
-- [Project name: CORD-ReDrugS](#project-name--cord-redrugs)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
+<!-- md-toc-begin -->
+    * [Table of Contents](#table-of-contents)
+  * [2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: A knowledge graph for COVID-19 response](#2020-07-28-marcin-joachimiak-lawrence-berkeley-natl-lab-a-knowledge-graph-for-covid-19-response)
+  * [2020-07-21 Michael Liebman, IPQ Analytics: Modeling COVID-19, from the clinic back](#2020-07-21-michael-liebman-ipq-analytics-modeling-covid-19-from-the-clinic-back)
+  * [Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.](#victor-mireles-semantic-web-company-covid-19-knowledge-graph)
+  * [2020-06-16 Feichen Shen and David Oniani, Mayo Clinic: Constructing Co-occurrence Network Embeddings](#2020-06-16-feichen-shen-and-david-oniani-mayo-clinic-constructing-co-occurrence-network-embeddings)
+  * [2020-06-02 Scott Malec, University of Pittsburgh: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's](#2020-06-02-scott-malec-university-of-pittsburgh-cord-semantictriples--machine-reading-for-covid-19-and-alzheimers)
+  * [2020-06-02 Pedro Szekely, USC Information Sciences Institute: A Knowledge Graph Integrating Annotations On 20,000 COVID-19 Scientific Articles](#2020-06-02-pedro-szekely-usc-information-sciences-institute-a-knowledge-graph-integrating-annotations-on-20000-covid-19-scientific-articles)
+  * [2020-05-26 Oliver Giles, SciBite: TERMite CORD19](#2020-05-26-oliver-giles-scibite-termite-cord19)
+  * [2020-05-19 Gaurav Vaidya: OmniCORD](#2020-05-19-gaurav-vaidya-omnicord)
+  * [2020-05-19 Gollam Rabby, VSE University, Prague: Entity-Based-Document-Classification-on-the-CORD---19-Corpus](#2020-05-19-gollam-rabby-vse-university-prague-entity-based-document-classification-on-the-cord---19-corpus)
+  * [2020-05-19 Marcin Joachimiak, Lawrence Berkeley National](#2020-05-19-marcin-joachimiak-lawrence-berkeley-national)
+  * [2020-05-19 Michael Liebman, IPQ Analytics LLC: Modeling COVID-19 From the Clinic Back](#2020-05-19-michael-liebman-ipq-analytics-llc-modeling-covid-19-from-the-clinic-back)
+  * [2020-05-19 David Booth, Mayo Clinic (consultant): CORD-19-on-FHIR](#2020-05-19-david-booth-mayo-clinic-consultant-cord-19-on-fhir)
+  * [2020-05-12 Franck Michel, Université Côte d’Azur, CNRS, Inria: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)](#2020-05-12-franck-michel-universit-cte-dazur-cnrs-inria-cord-19-named-entities-knowledge-graph-cord19-nekg)
+  * [Project name: COVID-KG](#project-name-covid-kg)
+  * [Project name: Covid19-pubannotation](#project-name-covid19-pubannotation)
+  * [Project name: CovidChallenge? (provisional)](#project-name-covidchallenge-provisional)
+  * [Project name: CORD-ReDrugS](#project-name-cord-redrugs)
+  * [@@@@](#)
+<!-- md-toc-end -->
 
 
 <!-- ################################################################################# -->
