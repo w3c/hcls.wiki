@@ -38,24 +38,25 @@ Draft paper: @@@@
 Slides: @@@@
 
 Video presentation (recorded @@@@): @@@@
+
 <!-- ################################################################################# -->
-## @@@@
+## 2020-07-21 Michael Liebman, IPQ Analytics: Modeling COVID-19, from the clinic back
 
-Contact name and email: @@@@
+Contact name and email: Michael Liebman <michael.liebman@ipqanalytics.com>
 
-Description: @@@@
+Description: 
 
-Data format(s): @@@@
+Data format(s): 
 
-Data license: @@@@
+Data license: 
 
-Website or github URL: @@@@
+Website or github URL: 
 
-Draft paper: @@@@
+Draft paper: 
 
-Slides: @@@@
+Slides: 
 
-Video presentation (recorded @@@@): @@@@
+Video presentation (recorded 2020-07-21): https://youtu.be/ueJunueo3hg
 
 <!-- ################################################################################# -->
 ##  Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.  
