@@ -1,6 +1,6 @@
-This page lists projects that are doing semantic annotation of the [CORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research).  If you know of a project that is not listed here, please add it **AND please contact [David Booth](mailto:david@dbooth.org)**, who chairs a weekly teleconference (11am Boston time) to coordinate and learn about each other's efforts.
+This page lists projects that are doing semantic annotation of the [CORD-19 dataset](https://pages.semanticscholar.org/coronavirus-research).  If you know of a project that is not listed here, please add it **AND please contact [David Booth](mailto:david@dbooth.org)**, who chairs a semi-weekly teleconference (11am Boston time) to coordinate and learn about each other's efforts.
 
-Teleconferences are announced on the public [W3C Healthcare and Life Sciences mailing list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/), and minutes are posted there.
+Teleconferences are announced on the public [W3C Healthcare and Life Sciences mailing list](http://lists.w3.org/Archives/Public/public-semweb-lifesci/).
 
 ### Table of Contents
 <!-- md-toc-begin -->
