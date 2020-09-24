@@ -4,7 +4,6 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
 
 ### Table of Contents
 <!-- md-toc-begin -->
-    * [Table of Contents](#table-of-contents)
   * [2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: A knowledge graph for COVID-19 response](#2020-07-28-marcin-joachimiak-lawrence-berkeley-natl-lab-a-knowledge-graph-for-covid-19-response)
   * [2020-07-21 Michael Liebman, IPQ Analytics: Modeling COVID-19, from the clinic back](#2020-07-21-michael-liebman-ipq-analytics-modeling-covid-19-from-the-clinic-back)
   * [Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.](#victor-mireles-semantic-web-company-covid-19-knowledge-graph)
