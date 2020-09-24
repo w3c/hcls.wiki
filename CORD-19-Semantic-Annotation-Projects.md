@@ -56,24 +56,25 @@ Draft paper: @@@@
 Slides: @@@@
 
 Video presentation (recorded @@@@): @@@@
+
 <!-- ################################################################################# -->
-## @@@@
+##  Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.  
 
-Contact name and email: @@@@
+Contact name and email: Victor Mireles-Chavez <victor.mireles-chavez@semantic-web.com>
 
-Description: @@@@
+Description: 
 
-Data format(s): @@@@
+Data format(s): 
 
-Data license: @@@@
+Data license: 
 
-Website or github URL: @@@@
+Website or github URL: 
 
-Draft paper: @@@@
+Draft paper: 
 
-Slides: @@@@
+Slides: https://docs.google.com/presentation/d/1xaS_88sJ47iSrvv0ezOfjscIvG2VINUe7vqrUEMiaCA/edit?usp=sharing
 
-Video presentation (recorded @@@@): @@@@
+Video presentation (Recorded 2020-06-16): https://youtu.be/HnoTDndSK_A
 
 <!-- ################################################################################# -->
 ## 2020-06-16 Feichen Shen and David Oniani, Mayo Clinic: Constructing Co-occurrence Network Embeddings
