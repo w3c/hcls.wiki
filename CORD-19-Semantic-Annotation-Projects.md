@@ -19,8 +19,9 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
 - [Project name: CORD-ReDrugS](#project-name-cord-redrugs)
 - [Project name:](#project-name)
 
+
 <!-- ################################################################################# -->
-## ####
+## @@@@
 
 Contact name and email: @@@@
 
@@ -37,7 +38,42 @@ Draft paper: @@@@
 Slides: @@@@
 
 Video presentation (recorded @@@@): @@@@
+<!-- ################################################################################# -->
+## @@@@
 
+Contact name and email: @@@@
+
+Description: @@@@
+
+Data format(s): @@@@
+
+Data license: @@@@
+
+Website or github URL: @@@@
+
+Draft paper: @@@@
+
+Slides: @@@@
+
+Video presentation (recorded @@@@): @@@@
+<!-- ################################################################################# -->
+## @@@@
+
+Contact name and email: @@@@
+
+Description: @@@@
+
+Data format(s): @@@@
+
+Data license: @@@@
+
+Website or github URL: @@@@
+
+Draft paper: @@@@
+
+Slides: @@@@
+
+Video presentation (recorded @@@@): @@@@
 
 <!-- ################################################################################# -->
 ## 2020-06-16 Feichen Shen and David Oniani, Mayo Clinic: Constructing Co-occurrence Network Embeddings
@@ -298,21 +334,23 @@ Website or github URL:
 
 Slides: 
 
-Video presentation (recorded @@@@): 
+Video presentation (recorded @@@@): None
 
 <!-- ################################################################################# -->
-## Project name: 
+## @@@@
 
-Contact name and email: 
+Contact name and email: @@@@
 
-Description: 
+Description: @@@@
 
-Data format(s): 
+Data format(s): @@@@
 
-Data license: 
+Data license: @@@@
 
-Website or github URL: 
+Website or github URL: @@@@
 
-Slides:
+Draft paper: @@@@
 
-Video presentation (recorded @@@@): 
+Slides: @@@@
+
+Video presentation (recorded @@@@): @@@@
