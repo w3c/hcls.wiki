@@ -38,7 +38,7 @@ Data license:
 
 Website or github URL: 
 
-Draft paper: https://www.biorxiv.org/content/10.1101/2020.08.17.254839v1
+Paper: https://www.biorxiv.org/content/10.1101/2020.08.17.254839v1
 
 Slides: https://docs.google.com/presentation/d/1_QVXyHeJMiFUHInaKlS8db9Yz0fpZUhK5aSG18JLFtw/edit#slide=id.g8cdd816443_0_877
 
