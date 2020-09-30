@@ -43,6 +43,14 @@ Slides: https://commons.wikimedia.org/wiki/File:W3_CORD-19_-_Wikidata_and_COVID-
 
 Video presentation (recorded 2020-09-29): 
 
+Chat comments made during presentation: 
+It is possible to link to the individual phrase from which a Wikidata statement originated. Demo at the reference for the “schizophrenia” claim in https://www.wikidata.org/w/index.php?title=Q13561329&oldid=1278213857#P1910 . 
+It has a “reference URL” that points to https://via.hypothes.is/https://pubmed.ncbi.nlm.nih.gov/11126396/#annotations:HVXGMnfUEeetV2sj-_VpSQ . 
+We are using existing vocabularies to the extent possible. SNOMED-CT and many others, however, are not openly licensed, so we cannot incorporate them wholesale. What we can do, though, is mapping. 
+Th ORKG structured annotations are a demo for COVID, they do not yet work at scale. 
+Here is an example of such an argumentation-focused knowledge graph: https://hi-knowledge.org/ 
+It focuses on invasion biology for now. 
+
 <!-- ################################################################################# -->
 ## 2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: KG-COVID-19, A knowledge graph for COVID-19 response
 
