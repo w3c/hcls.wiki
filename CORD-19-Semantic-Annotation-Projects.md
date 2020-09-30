@@ -4,6 +4,7 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
 
 ### Table of Contents
 <!-- md-toc-begin -->
+  * [2020-09-29 Houcemeddine Turki, University of Sfax, Tunisia: Wikidata and COVID-19, Creating a collaborative knowledge graph from CORD-19 scholarly publications](#2020-09-29-houcemeddine-turki-university-of-sfax-tunisia-wikidata-and-covid-19-creating-a-collaborative-knowledge-graph-from-cord-19-scholarly-publications)
   * [2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: KG-COVID-19, A knowledge graph for COVID-19 response](#2020-07-28-marcin-joachimiak-lawrence-berkeley-natl-lab-kg-covid-19-a-knowledge-graph-for-covid-19-response)
   * [2020-07-21 Michael Liebman, IPQ Analytics: Modeling COVID-19, from the clinic back](#2020-07-21-michael-liebman-ipq-analytics-modeling-covid-19-from-the-clinic-back)
   * [Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.](#victor-mireles-semantic-web-company-covid-19-knowledge-graph)
@@ -21,9 +22,26 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
   * [Project name: Covid19-pubannotation](#project-name-covid19-pubannotation)
   * [Project name: CovidChallenge? (provisional)](#project-name-covidchallenge-provisional)
   * [Project name: CORD-ReDrugS](#project-name-cord-redrugs)
-  * [@@@@](#)
 <!-- md-toc-end -->
 
+<!-- ################################################################################# -->
+## 2020-09-29 Houcemeddine Turki, University of Sfax, Tunisia: Wikidata and COVID-19, Creating a collaborative knowledge graph from CORD-19 scholarly publications
+
+Contact name and email: Houcemeddine A. Turki <turkiabdelwaheb@hotmail.fr>
+
+Description: Knowledge graphs are an essential ingredient for information systems to handle the ever growing COVID-19 data on a daily basis. This presentation explains how open and collaborative FAIR knowledge bases like Wikidata can be useful to create a large-scale semantic representation of COVID-19 information from CORD-19 scholarly publications. I give an overview of how a data model has been collaboratively developed and maintained for COVID-19 knowledge, and I provide a detailed snapshot about the various methods used to extract items and statements from CORD-19 research papers. Then, I outline the tools for the enrichment of COVID-19 information on Wikidata as well as the knowledge graph validation methods applicable to COVID-19 knowledge. Finally, I describe the COVID-19 information in Wikidata and discuss its usefulness in supporting human decisions and social recommendations about the infectious disease. 
+
+Data format(s): 
+
+Data license: 
+
+Website or github URL: 
+
+Draft paper: https://zenodo.org/record/4033382
+
+Slides: https://commons.wikimedia.org/wiki/File:W3_CORD-19_-_Wikidata_and_COVID-19.pdf
+
+Video presentation (recorded 2020-09-29): 
 
 <!-- ################################################################################# -->
 ## 2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: KG-COVID-19, A knowledge graph for COVID-19 response
@@ -290,6 +308,7 @@ Slides:
 
 Video presentation (recorded @@@@): 
 
+
 <!-- ################################################################################# -->
 ## Project name: Covid19-pubannotation
 
@@ -307,6 +326,7 @@ Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87
 
 Video presentation (recorded @@@@): 
 
+
 <!-- ################################################################################# -->
 ## Project name: CovidChallenge? (provisional)
 
@@ -323,6 +343,7 @@ Website or github URL:   Coming soon
 Slides:
 
 Video presentation (recorded @@@@): 
+
 
 <!-- ################################################################################# -->
 ## Project name: CORD-ReDrugS 
@@ -342,23 +363,23 @@ Website or github URL:
 
 Slides: 
 
-Video presentation (recorded @@@@): None
+Video presentation (recorded  ): None
 
 <!-- ################################################################################# -->
 ## @@@@
 
-Contact name and email: @@@@
+Contact name and email: 
 
-Description: @@@@
+Description: 
 
-Data format(s): @@@@
+Data format(s): 
 
-Data license: @@@@
+Data license: 
 
-Website or github URL: @@@@
+Website or github URL: 
 
-Draft paper: @@@@
+Draft paper: 
 
-Slides: @@@@
+Slides: 
 
-Video presentation (recorded @@@@): @@@@
+Video presentation (recorded  ): 
