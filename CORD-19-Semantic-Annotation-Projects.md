@@ -4,7 +4,7 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
 
 ### Table of Contents
 <!-- md-toc-begin -->
-  * [2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: A knowledge graph for COVID-19 response](#2020-07-28-marcin-joachimiak-lawrence-berkeley-natl-lab-a-knowledge-graph-for-covid-19-response)
+  * [2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: KG-COVID-19, A knowledge graph for COVID-19 response](#2020-07-28-marcin-joachimiak-lawrence-berkeley-natl-lab-kg-covid-19-a-knowledge-graph-for-covid-19-response)
   * [2020-07-21 Michael Liebman, IPQ Analytics: Modeling COVID-19, from the clinic back](#2020-07-21-michael-liebman-ipq-analytics-modeling-covid-19-from-the-clinic-back)
   * [Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.](#victor-mireles-semantic-web-company-covid-19-knowledge-graph)
   * [2020-06-16 Feichen Shen and David Oniani, Mayo Clinic: Constructing Co-occurrence Network Embeddings](#2020-06-16-feichen-shen-and-david-oniani-mayo-clinic-constructing-co-occurrence-network-embeddings)
@@ -26,7 +26,7 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
 
 
 <!-- ################################################################################# -->
-## 2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: A knowledge graph for COVID-19 response
+## 2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: KG-COVID-19, A knowledge graph for COVID-19 response
 
 Contact name and email: Marcin Joachimiak <marcinjoachimiak@gmail.com>
 
@@ -38,7 +38,7 @@ Data license:
 
 Website or github URL: 
 
-Draft paper: 
+Draft paper: https://www.biorxiv.org/content/10.1101/2020.08.17.254839v1
 
 Slides: https://docs.google.com/presentation/d/1_QVXyHeJMiFUHInaKlS8db9Yz0fpZUhK5aSG18JLFtw/edit#slide=id.g8cdd816443_0_877
 
