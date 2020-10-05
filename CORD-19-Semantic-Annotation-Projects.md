@@ -41,7 +41,7 @@ Draft paper: https://zenodo.org/record/4033382 and https://zenodo.org/record/400
 
 Slides: https://commons.wikimedia.org/wiki/File:W3_CORD-19_-_Wikidata_and_COVID-19.pdf
 
-Video presentation (recorded 2020-09-29): 
+Video presentation (recorded 2020-09-29): https://youtu.be/TwudGFtT4A4
 
 Chat comments made during presentation: 
 It is possible to link to the individual phrase from which a Wikidata statement originated. Demo at the reference for the “schizophrenia” claim in https://www.wikidata.org/w/index.php?title=Q13561329&oldid=1278213857#P1910 . 
