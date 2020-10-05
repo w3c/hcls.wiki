@@ -37,7 +37,7 @@ Data license: CC0
 
 Website or github URL: https://www.wikidata.org/wiki/Wikidata:WikiProject_COVID-19
 
-Draft paper: https://zenodo.org/record/4033382
+Draft paper: https://zenodo.org/record/4033382 and https://zenodo.org/record/4008359
 
 Slides: https://commons.wikimedia.org/wiki/File:W3_CORD-19_-_Wikidata_and_COVID-19.pdf
 
