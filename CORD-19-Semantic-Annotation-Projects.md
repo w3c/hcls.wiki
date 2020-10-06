@@ -7,7 +7,8 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
   * [2020-09-29 Houcemeddine Turki, University of Sfax, Tunisia: Wikidata and COVID-19, Creating a collaborative knowledge graph from CORD-19 scholarly publications](#2020-09-29-houcemeddine-turki-university-of-sfax-tunisia-wikidata-and-covid-19-creating-a-collaborative-knowledge-graph-from-cord-19-scholarly-publications)
   * [2020-07-28 Marcin Joachimiak, Lawrence Berkeley Natl Lab: KG-COVID-19, A knowledge graph for COVID-19 response](#2020-07-28-marcin-joachimiak-lawrence-berkeley-natl-lab-kg-covid-19-a-knowledge-graph-for-covid-19-response)
   * [2020-07-21 Michael Liebman, IPQ Analytics: Modeling COVID-19, from the clinic back](#2020-07-21-michael-liebman-ipq-analytics-modeling-covid-19-from-the-clinic-back)
-  * [Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.](#victor-mireles-semantic-web-company-covid-19-knowledge-graph)
+  * [2020-06-23 Jin-Dong Kim Covid19-PubAnnotation](#2020-06-23-jin-dong-kim-covid19-pubannotation)
+  * [2020-06-16 Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.](#2020-06-16-victor-mireles-semantic-web-company-covid-19-knowledge-graph)
   * [2020-06-16 Feichen Shen and David Oniani, Mayo Clinic: Constructing Co-occurrence Network Embeddings](#2020-06-16-feichen-shen-and-david-oniani-mayo-clinic-constructing-co-occurrence-network-embeddings)
   * [2020-06-02 Scott Malec, University of Pittsburgh: CORD-SEMANTICTRIPLES / Machine Reading for COVID-19 and Alzheimer's](#2020-06-02-scott-malec-university-of-pittsburgh-cord-semantictriples--machine-reading-for-covid-19-and-alzheimers)
   * [2020-06-02 Pedro Szekely, USC Information Sciences Institute: A Knowledge Graph Integrating Annotations On 20,000 COVID-19 Scientific Articles](#2020-06-02-pedro-szekely-usc-information-sciences-institute-a-knowledge-graph-integrating-annotations-on-20000-covid-19-scientific-articles)
@@ -19,9 +20,8 @@ Teleconferences are announced on the public [W3C Healthcare and Life Sciences ma
   * [2020-05-19 David Booth, Mayo Clinic (consultant): CORD-19-on-FHIR](#2020-05-19-david-booth-mayo-clinic-consultant-cord-19-on-fhir)
   * [2020-05-12 Franck Michel, Université Côte d’Azur, CNRS, Inria: CORD-19 Named Entities Knowledge Graph (CORD19-NEKG)](#2020-05-12-franck-michel-universit-cte-dazur-cnrs-inria-cord-19-named-entities-knowledge-graph-cord19-nekg)
   * [Project name: COVID-KG](#project-name-covid-kg)
-  * [Project name: Covid19-pubannotation](#project-name-covid19-pubannotation)
-  * [Project name: CovidChallenge? (provisional)](#project-name-covidchallenge-provisional)
   * [Project name: CORD-ReDrugS](#project-name-cord-redrugs)
+  * [@@@@](#)
 <!-- md-toc-end -->
 
 <!-- ################################################################################# -->
@@ -92,7 +92,26 @@ Video presentation (recorded 2020-07-21): https://youtu.be/ueJunueo3hg
 
 
 <!-- ################################################################################# -->
-##  Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.  
+## 2020-06-23 Jin-Dong Kim Covid19-PubAnnotation
+
+Contact name and email: Jin-Dong Kim <jindong.kim@gmail.com>
+
+Description: PubAnnotation is a repository of text annotations, especially those made to literature of life sciences, e.g., PubMed or PMC articles. If one has such annotations, they can be registered in PubAnnotation. When annotations are registered, PubAnnotation aligns them to the canonical text that is taken from PubMed and PMC, which means all the annotations in PubAnnotation are linked to each other through canonical texts. It is a new way of publishing or sharing text annotations using recent web technology: annotations will become accessible and searchable through standard web protocol, e.g., REST API.
+
+Data format(s): 
+
+Data license: 
+
+Website or github URL: http://pubannotation.org/
+
+Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87McuDVaLbI1g/edit#slide=id.g726dbf02a0_0_0
+
+Video presentation (recorded 2020-06-23): 
+
+
+
+<!-- ################################################################################# -->
+## 2020-06-16 Victor Mireles, Semantic Web Company: COVID-19 Knowledge Graph.  
 
 Contact name and email: Victor Mireles-Chavez <victor.mireles-chavez@semantic-web.com>
 
@@ -313,42 +332,6 @@ Data license: TBD, as open as possible.
 Website or github URL: http://github.com/GillesVandewiele/COVID-KG/ & https://www.kaggle.com/group16/covid19-literature-knowledge-graph 
 
 Slides: 
-
-Video presentation (recorded @@@@): 
-
-
-<!-- ################################################################################# -->
-## Project name: Covid19-pubannotation
-
-Contact name and email: Jin-Dong Kim <jindong.kim@gmail.com>
-
-Description: PubAnnotation is a repository of text annotations, especially those made to literature of life sciences, e.g., PubMed or PMC articles. If one has such annotations, they can be registered in PubAnnotation. When annotations are registered, PubAnnotation aligns them to the canonical text that is taken from PubMed and PMC, which means all the annotations in PubAnnotation are linked to each other through canonical texts. It is a new way of publishing or sharing text annotations using recent web technology: annotations will become accessible and searchable through standard web protocol, e.g., REST API.
-
-Data format(s): 
-
-Data license: 
-
-Website or github URL: http://pubannotation.org/
-
-Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87McuDVaLbI1g/edit#slide=id.g726dbf02a0_0_0
-
-Video presentation (recorded @@@@): 
-
-
-<!-- ################################################################################# -->
-## Project name: CovidChallenge? (provisional)
-
-Contact name and email: Victor Mireles victor.mireles@semantic-web.com 
-
-Description:  RDFizing several annotations on the Cord19 dataset (kaggle’s paper) that are around in different vocabularies. Current vocabularies: gene ontology, ChEBI, human phenotype ontology, MeSH disease.  
-
-Data format(s): RDF
-
-Data license: Coming soon 
-
-Website or github URL:   Coming soon
-
-Slides:
 
 Video presentation (recorded @@@@): 
 
