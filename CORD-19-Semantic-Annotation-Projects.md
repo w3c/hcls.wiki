@@ -314,6 +314,8 @@ Website or github URL: https://github.com/Wimmics/cord19-nekg
 Download: https://github.com/Wimmics/cord19-nekg/tree/master/dataset
 SPARQL endpoint: https://covid19.i3s.unice.fr/sparql
 
+Paper: https://hal.archives-ouvertes.fr/hal-02939363/document
+
 Slides: https://www.dropbox.com/s/nnyg1o45f9dvimk/20200512%20Covid-on-the-Web%20-%20CORD-19%20semantic%20annotations.pdf?dl=0
 
 Video presentation (recorded May 12, 2020): https://www.youtube.com/watch?v=oUk9PXGM2fY
