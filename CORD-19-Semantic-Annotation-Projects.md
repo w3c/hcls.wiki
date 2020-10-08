@@ -102,7 +102,7 @@ Data format(s):
 
 Data license: 
 
-Website or github URL: http://pubannotation.org/
+Website or github URL: https://pubannotation.org/
 
 Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87McuDVaLbI1g/edit#slide=id.g726dbf02a0_0_0
 
