@@ -106,7 +106,7 @@ Website or github URL: https://pubannotation.org/
 
 Slides: https://docs.google.com/presentation/d/1ynoe1Xxc_-rTiebbvvuPBQMaktK-DX87McuDVaLbI1g/edit#slide=id.g726dbf02a0_0_0
 
-Video presentation (recorded 2020-06-23): 
+Video presentation (recorded 2020-06-23): https://youtu.be/LKz9kRtLi9I
 
 
 
